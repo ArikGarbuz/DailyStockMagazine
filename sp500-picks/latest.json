@@ -1,285 +1,305 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T15:59:51.130Z",
-  "windowStart": 120,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T21:35:12.452Z",
+  "windowStart": 160,
   "windowSize": 40,
-  "cyclePosition": 3,
+  "cyclePosition": 4,
   "totalWindows": 13,
   "requested": 15,
-  "picked": 11,
-  "skippedCount": 29,
+  "picked": 13,
+  "skippedCount": 27,
   "skipped": [
     {
-      "ticker": "CMCSA",
+      "ticker": "DTE",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "FIX",
+      "ticker": "DUK",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "CAG",
+      "ticker": "SATS",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "STZ",
+      "ticker": "ECL",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "CEG",
+      "ticker": "ELV",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "COO",
+      "ticker": "EME",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "CPRT",
+      "ticker": "ETR",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "CPAY",
+      "ticker": "EOG",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "CSGP",
+      "ticker": "EPAM",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "CCI",
+      "ticker": "EQT",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "CSX",
+      "ticker": "EQR",
+      "reason": "profile lookup failed: empty profile response"
+    },
+    {
+      "ticker": "ERIE",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "CMI",
+      "ticker": "ESS",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DHR",
+      "ticker": "EL",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DRI",
+      "ticker": "EG",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DDOG",
+      "ticker": "EVRG",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DVA",
+      "ticker": "ES",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DECK",
+      "ticker": "EXE",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DELL",
+      "ticker": "EXPD",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DAL",
+      "ticker": "XOM",
+      "reason": "no official website (Finnhub weburl empty)"
+    },
+    {
+      "ticker": "FFIV",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DXCM",
+      "ticker": "FDS",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "FANG",
+      "ticker": "FICO",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DLR",
+      "ticker": "FAST",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DG",
+      "ticker": "FRT",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "D",
+      "ticker": "FIS",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "DPZ",
-      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
-    },
-    {
-      "ticker": "DASH",
-      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
-    },
-    {
-      "ticker": "DOV",
-      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
-    },
-    {
-      "ticker": "DOW",
-      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
-    },
-    {
-      "ticker": "DHI",
+      "ticker": "FITB",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     }
   ],
   "picks": [
     {
-      "ticker": "COP",
-      "name": "ConocoPhillips",
+      "ticker": "DD",
+      "name": "DuPont",
       "skipped": false,
-      "website": "https://www.conocophillips.com/",
-      "industry": "Energy",
-      "marketCap": "$166.3B",
-      "description": "ConocoPhillips Company is an American multinational corporation engaged in hydrocarbon exploration and production. It is based in the Energy Corridor district of Houston, Texas.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/ConocoPhillips",
-      "employees": 10800,
-      "price": 137.74,
-      "change": -2.0898
+      "website": "https://www.dupont.com/",
+      "industry": "Industrial Conglomerates",
+      "marketCap": "$21.2B",
+      "description": "DuPont de Nemours, Inc., commonly shortened to DuPont, is a company headquartered and organized in Delaware that produces products for the healthcare, water, construction and industrial markets. It was formed in 1802 by French-American chemist and industrialist Éleuthère Irénée du Pont de Nemours.",
+      "descriptionHE": "דופונט היא חברה אמריקאית, שהוקמה לטובת מיזוג של דאו כימיקלים ודופונט ב-31 באוגוסט 2017.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/DuPont",
+      "employees": 98000,
+      "price": 160.72,
+      "change": 0.2808
     },
     {
-      "ticker": "ED",
-      "name": "Consolidated Edison",
+      "ticker": "ETN",
+      "name": "Eaton Corporation",
       "skipped": false,
-      "website": "https://www.conedison.com/",
-      "industry": "Utilities",
-      "marketCap": "$44.3B",
-      "description": "Consolidated Edison, Inc., commonly known as Con Edison or ConEd, is an energy company based in New York City. It is one of the largest investor-owned energy companies in the United States, with approximately $15.26 billion in annual revenues as of 2024, and over $70 billion in assets. The company provides a wide range of energy-related products and services to its customers through its subsidiaries:Consolidated Edison Company of New York, Inc. (CECONY), a regulated utility providing electric and gas service in New York City and Westchester County, New York, and steam service in the borough of Manhattan;\nOrange and Rockland Utilities, Inc., a regulated utility serving customers in a 1,300-square-mile (3,400 km2) area in southeastern New York and northern New Jersey; and,\nCon Edison Transmission, Inc., which invests in electric and natural gas transmission projects.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Consolidated_Edison",
-      "employees": 15591,
-      "price": 119.04,
-      "change": -0.2848
-    },
-    {
-      "ticker": "GLW",
-      "name": "Corning Inc.",
-      "skipped": false,
-      "website": "https://www.corning.com/",
+      "website": "https://www.eaton.com/",
       "industry": "Electrical Equipment",
-      "marketCap": "$99.7B",
-      "description": "Corning Incorporated is an American multinational technology company specializing in glass, ceramics, and related materials and technologies including advanced optics, primarily for industrial and scientific applications. Founded in 1851, the company was called Corning Glass Works for most of its history. Corning was known during the 20th century for its consumer product lines, such as including CorningWare and Visions Pyroceram-based cookware, Corelle Vitrelle tableware, and Pyrex glass bakeware. It divested its consumer product lines in 1998 by selling the Corning Consumer Products Company to Borden.",
+      "marketCap": "$138.3B",
+      "description": "Eaton Corporation plc is an American-Irish multinational power management company, with global headquarters at the Eaton House in Dublin and a primary administrative center in Beachwood, Ohio. Eaton has more than 85,000 employees and sells products to customers in more than 175 countries.",
       "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Corning_Inc.",
-      "employees": 46200,
-      "price": 120.88,
-      "change": 4.45
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eaton_Corporation",
+      "employees": 92000,
+      "price": 342.78,
+      "change": -3.7162
     },
     {
-      "ticker": "CTVA",
-      "name": "Corteva",
+      "ticker": "EBAY",
+      "name": "eBay Inc.",
       "skipped": false,
-      "website": "https://www.corteva.com",
-      "industry": "Chemicals",
-      "marketCap": "$5.4B",
-      "description": "Corteva, Inc. is an American company devoted to products for seeds and crop protection, including herbicides, insecticides, fungicides, and biologicals that are sold in 110 countries. The company's name combines \"cor\" with \"teva\". It is headquartered in Indianapolis, Indiana. Its primary brand is Pioneer Hi-Bred International.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Corteva",
-      "employees": 21000,
-      "price": 8.27,
-      "change": 1.348
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco",
-      "skipped": false,
-      "website": "https://www.costco.com/",
+      "website": "https://www.ebayinc.com/",
       "industry": "Retail",
-      "marketCap": "$483.1B",
-      "description": "Costco Wholesale Corporation is an American multinational corporation that operates a chain of membership-only big-box warehouse club retail stores. As of 2026, Costco is the third-largest retailer in the world, and as of August 2024, the world's largest retailer of beef, poultry, organic produce, and wine, with just under a third of American consumers regularly shopping at Costco warehouses. As of 2026, Costco is ranked 13th on the Fortune 500 rankings of the largest United States corporations by total revenue.",
-      "descriptionHE": "קוסטקו היא רשת חנויות הסיטונאות הגדולה ביותר בארצות הברית והתשיעית בעולם. נכון לפברואר 2024 החברה מפעילה 871 חנויות בארצות הברית, קנדה, אוסטרליה, מקסיקו, טאיוואן, קוריאה הדרומית, יפן וספרד. נכון לדצמבר 2023 היא רשת המזון השנייה הגדולה בעולם אחרי וולמארט.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Costco",
-      "employees": 316000,
-      "price": 1096.74,
-      "change": 0.5916
+      "marketCap": "$47.1B",
+      "description": "eBay Inc. is an American multinational e-commerce company based in San Jose, California, that allows users to buy or view items via retail sales through online marketplaces and websites in 190 markets worldwide. Sales occur either via online auctions or \"Buy It Now\" instant sales, and the company charges commissions to sellers upon sale. eBay was founded by Pierre Omidyar in September 1995. In 2021, eBay had approximately 17 million global sellers; in 2023, it reported 132 million annual active buyers worldwide and handled $73 billion in transactions, 48% of which were in the United States. In 2023, the company had a take rate of 13.81%.",
+      "descriptionHE": "איביי הוא אתר מכירות פומביות וישירות באינטרנט, כמו גם שמה של החברה האמריקנית המנהלת אותו, .eBay, Inc. האתר הוא שוק עולמי מקוון המאפשר מסחר מקומי, ובינלאומי. המוכרים הם אנשים פרטיים ועסקים קטנים עד בינוניים המציעים מיליוני פריטים ושירותים דרך הפלטפורמה המקוונת.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/EBay",
+      "employees": 12600,
+      "price": 108.01,
+      "change": 0.5773
     },
     {
-      "ticker": "CRH",
-      "name": "CRH plc",
+      "ticker": "EIX",
+      "name": "Edison International",
       "skipped": false,
-      "website": "https://www.crh.com",
-      "industry": "Construction",
-      "marketCap": "$62.4B",
-      "description": "CRH plc is an American-Irish building materials provider headquartered in Dublin and New York, United States. CRH produces construction materials, primarily aggregates and cement, and manufactures ready-mixed concrete, asphalt concrete, and infrastructural components, of which it is one of the largest suppliers in North America. CRH operates 3,961 locations in 28 countries, including North America, Europe, Australia, and the Philippines.",
-      "descriptionHE": "CRH plc הוא תאגיד רב-לאומי המייצר ומשווק חומרי בניין שבסיסו בדבלין, אירלנד. התאגיד מייצר בעיקר אגרגטים, מלט, בטון מוכן, בטון אספלט ורכיבי תשתית, והוא אחד הספקים הגדולים ביותר בתחום בצפון אמריקה ואירופה, עם 3,816 אתרי ייצור ונקודות מכירה ב-28 מדינות בצפון אמריקה, אירופה, אוסטרליה והפיליפינים.\nתאגיד CRH הוא בין יצרני המלט הגדולים בעולם ומדורג במקום ה-457 ברשימת פורצ'ן גלובל 500 של התאגידים הגדולים בעולם.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/CRH_plc",
-      "employees": 71000,
-      "price": 94.98,
-      "change": 1.1933
+      "website": "https://www.edison.com/",
+      "industry": "Utilities",
+      "marketCap": "$24.7B",
+      "description": "Edison International is a public utility holding company based in Rosemead, California. Its subsidiaries include Southern California Edison, and unregulated non-utility business assets Edison Energy. Edison's roots trace back to Holt & Knupps, a company founded in 1886 as a provider of street lights in Visalia, California.",
+      "descriptionHE": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Edison_International",
+      "employees": 16677,
+      "price": 64.37,
+      "change": 0.2648
     },
     {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
       "skipped": false,
-      "website": "https://ir.crowdstrike.com/",
-      "industry": "Technology",
-      "marketCap": "$246.6B",
-      "description": "CrowdStrike Holdings, Inc. is an American cybersecurity technology company based in Austin, Texas. It provides endpoint security, threat intelligence, and cyberattack response services. The company was co-founded in 2011 by George Kurtz, Dmitri Alperovitch, and Gregg Marston. Kurtz is the CEO. CrowdStrike went public on the Nasdaq in 2019 and joined the S&P 500 index in 2024.",
-      "descriptionHE": "קראודסטרייק היא חברה ציבורית אמריקאית העוסקת בהגנת סייבר, שבסיסה באוסטין, טקסס. החברה הייתה מעורבת בחקירות של מתקפות סייבר משמעותיות, כולל מתקפת ההאקרים על סרטי סוני ב-2014, במתקפות סייבר של DNC על הוועדה הלאומית הדמוקרטית, ובדליפת תכתובות דואר אלקטרוני של הוועדה הלאומית הדמוקרטית ב-2016. ביולי 2024, עדכון פגום לתוכנת אבטחה של החברה גרם לשיבושים גלובליים בשירותי מחשוב, והשפיע על טיסות, גופי שידור ושירותים נוספים.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/CrowdStrike",
-      "employees": 7925,
-      "price": 272.9,
-      "change": 14.0648
-    },
-    {
-      "ticker": "CVS",
-      "name": "CVS Health",
-      "skipped": false,
-      "website": "https://cvshealth.com/",
+      "website": "https://www.edwards.com",
       "industry": "Health Care",
-      "marketCap": "$107.7B",
-      "description": "CVS Health Corporation is an American multinational healthcare company that owns CVS Pharmacy, a retail pharmacy chain; CVS Caremark, a pharmacy benefits manager; and Aetna, a health insurance provider, among many other brands. The company is the world's second largest healthcare company, behind UnitedHealth Group. In 2023, the company was ranked 64th in the Forbes Global 2000. CVS started in Lowell, Massachusetts by brothers Stanley and Sidney Goldstein and their partner Ralph Hoagland. The name stood for Consumer Value Stores.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/CVS_Health",
-      "employees": 300000,
-      "price": 84.53,
-      "change": 0.3919
+      "marketCap": "$60.4B",
+      "description": "Edwards Lifesciences Corporation is an American medical technology company headquartered in Irvine, California, specializing in tissue heart valves and transcatheter technologies for the treatment of structural heart disease. The company has manufacturing facilities at the Irvine headquarters, as well as in Draper, Utah; Costa Rica; Singapore; and Limerick, Ireland. The company is also constructing a manufacturing plant in Moncada, near Valencia, Spain, with a €150 million investment. Production is scheduled to begin in 2027.",
+      "descriptionHE": "Edwards Lifesciences‏ היא מפתחת, יצרנית ומשווקת עולמית של התקנים רפואיים בתחום קרדיולוגיה וציוד ליחידה לטיפול נמרץ.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Edwards_Lifesciences",
+      "employees": 14000,
+      "price": 107.67,
+      "change": 2.5819
     },
     {
-      "ticker": "DE",
-      "name": "Deere & Company",
+      "ticker": "EA",
+      "name": "Electronic Arts",
       "skipped": false,
-      "website": "https://www.deere.com/",
-      "industry": "Machinery",
-      "marketCap": "$174.0B",
-      "description": "Deere & Company, is an American corporation that manufactures agricultural machinery, heavy equipment, forestry machinery, diesel engines, drivetrains used in heavy equipment and lawn care equipment. It also provides financial services and other related activities.",
-      "descriptionHE": "ג'ון דיר היא חברה לציוד מכני חקלאי (צמ\"ח), הנקראת על שם מייסדה, ג'ון דיר ומובילה בתחום הציוד החקלאי בעולם. ג'ון דיר הייתה ב-2013 חברת המכונות הגדולה בעולם, והיא מובילה בתחומי טכנולוגיה חקלאית מתקדמת כגון בתחום חקלאות מדייקת עם חברות בת כגון NavCom שפיתחה את מערכת הניווט היחסי StarFire. הכלים שמייצרת החברה צבועים בדרך כלל בירוק.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Deere",
-      "employees": 67000,
-      "price": 666.54,
-      "change": 3.2579
+      "website": "https://www.ea.com/",
+      "industry": "Media",
+      "marketCap": "$53.0B",
+      "description": "Electronic Arts Inc. (EA) is an American video game company headquartered in Redwood City, California, United States. Founded in May 1982 by former Apple employee Trip Hawkins, the company was a pioneer of the early home computer game industry and promoted the designers and programmers responsible for its games as \"software artists\". EA published numerous games and some productivity software for personal computers, all of which were developed by external individuals or groups until 1987's Skate or Die! The company shifted toward internal game studios, often through acquisitions, such as Distinctive Software becoming EA Canada in 1991.",
+      "descriptionHE": "Electronic Arts היא חברה בין-לאומית לפיתוח, שיווק והפצת משחקי וידאו.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Electronic_Arts",
+      "employees": 11000,
+      "price": null,
+      "change": null
     },
     {
-      "ticker": "DVN",
-      "name": "Devon Energy",
+      "ticker": "EMR",
+      "name": "Emerson Electric",
       "skipped": false,
-      "website": "https://www.devonenergy.com",
-      "industry": "Energy",
-      "marketCap": "$51.0B",
-      "description": "Devon Energy Corporation is an American company engaged in hydrocarbon exploration. It is organized in Delaware with headquarters in Houston, Texas. Its operations are in the Delaware Basin, Eagle Ford Group, and the Rocky Mountains.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Devon_Energy",
-      "employees": 5900,
-      "price": 44.02,
-      "change": -1.6533
+      "website": "https://www.emerson.com/en-us",
+      "industry": "Electrical Equipment",
+      "marketCap": "$93.0B",
+      "description": "Emerson Electric Co., commonly known as Emerson, is an American multinational corporation headquartered in St. Louis, Missouri. The Fortune 500 company manufactures and delivers a range of industrial automation and control systems, climate control solutions, measurement and analytical instrumentation, and provides engineering services for industrial, commercial, and consumer markets.",
+      "descriptionHE": "אמרסון היא תאגיד אמריקאי רב-לאומי שבסיסו בסנט לואיס, מיזורי. היא חברת Fortune 500 ומספקת מגוון שירותי הנדסה, מייצרת ציוד אוטומציה תעשייתית, מערכות בקרת אקלים ומכשירי מדידה מדויקים, ומספקת הנדסת תוכנה לשווקים תעשייתיים, מסחריים וצרכניים.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Emerson_Electric",
+      "employees": 134900,
+      "price": 166.98,
+      "change": -1.4867
     },
     {
-      "ticker": "DLTR",
-      "name": "Dollar Tree",
+      "ticker": "EFX",
+      "name": "Equifax",
       "skipped": false,
-      "website": "https://www.dollartree.com/",
-      "industry": "Retail",
-      "marketCap": "$27.5B",
-      "description": "Dollar Tree, Inc., formerly known as Dollar Tree Stores, Inc., is an American multi-price-point chain of discount variety stores. Headquartered in Chesapeake, Virginia, it is a Fortune 500 company and as of August 1, 2026 operates 9,150 stores throughout the 48 contiguous U.S. states and Canada. Its stores are supported by a nationwide logistics network of 24 distribution centers.",
+      "website": "https://www.equifax.com/",
+      "industry": "Professional Services",
+      "marketCap": "$20.7B",
+      "description": "Equifax Inc. is an American multinational consumer credit reporting agency headquartered in Atlanta, Georgia, and is one of the three largest consumer credit reporting agencies, along with Experian and TransUnion. Equifax collects and aggregates information on more than 800 million individual consumers and more than 88 million businesses worldwide. In addition to credit and demographic data and services to business, Equifax sells credit monitoring and fraud prevention services directly to consumers.",
       "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dollar_Tree",
-      "employees": 145000,
-      "price": 145.73,
-      "change": -1.3271
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Equifax",
+      "employees": 9500,
+      "price": 178.77,
+      "change": 0.9601
+    },
+    {
+      "ticker": "EQIX",
+      "name": "Equinix",
+      "skipped": false,
+      "website": "https://www.equinix.com/",
+      "industry": "Real Estate",
+      "marketCap": "$100.7B",
+      "description": "Equinix Inc., is an American multinational internet and data center company headquartered in Redwood City, California. It specialized in internet connectivity and data center colocation centers, commonly known as carrier hotels, until the company converted to a real estate investment trust (REIT) in January 2015. It is listed on the Nasdaq stock exchange under the ticker symbol EQIX. As of 2025, the company operates 260 data centers in 33 countries, across five continents and employed more than 13,000 people worldwide.",
+      "descriptionHE": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Equinix",
+      "employees": 8378,
+      "price": 1014.52,
+      "change": -0.2282
+    },
+    {
+      "ticker": "EXC",
+      "name": "Exelon",
+      "skipped": false,
+      "website": "https://www.exeloncorp.com/",
+      "industry": "Utilities",
+      "marketCap": "$47.9B",
+      "description": "Exelon Corporation is an American public utility headquartered in Chicago, and incorporated in Pennsylvania. Exelon is the largest electric parent company in the United States by revenue and is the largest regulated electric utility in the United States with approximately 10 million customers. The company is ranked 187th on the Fortune 500.",
+      "descriptionHE": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Exelon",
+      "employees": 34000,
+      "price": 45.96,
+      "change": -0.6485
+    },
+    {
+      "ticker": "EXPE",
+      "name": "Expedia Group",
+      "skipped": false,
+      "website": "https://www.expediagroup.com",
+      "industry": "Hotels, Restaurants & Leisure",
+      "marketCap": "$30.0B",
+      "description": "Expedia Group, Inc. is an American travel technology company that owns and operates travel fare aggregators and travel metasearch engines, including Expedia, Hotels.com, Vrbo, Travelocity, Hotwire.com, Orbitz, Ebookers, CheapTickets, CarRentals.com, Expedia Cruises, Wotif, and Trivago. Over 3.5 million lodging facilities and flights on over 500 airlines are bookable on the company's websites. It has 16,500 employees, and its headquarters are located in Seattle, Washington.",
+      "descriptionHE": "קבוצת אקספדיה היא חברת טכנולוגיית נסיעות אמריקאית שבבעלותה אתרים ומנועי חיפוש על לנסיעות, כולל Expedia,‏ Hotels.com,‏ Vrbo,‏ Travelocity,‏ Hotwire.com, Orbitz,‏ Ebookers,‏ CheapTickets,‏ CarRentals.com,‏ Expedia Cruises,‏ Wotif ו־Trivago. מעל 3.5 מיליון אתרי לינה וטיסות ביותר מ-500 חברות תעופה ניתנים להזמנה באתרי האינטרנט של החברה. לחברה 16,500 עובדים, והמטה שלה ממוקם בסיאטל, וושינגטון.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Expedia_Group",
+      "employees": 16000,
+      "price": 258.23,
+      "change": 2.0833
+    },
+    {
+      "ticker": "EXR",
+      "name": "Extra Space Storage",
+      "skipped": false,
+      "website": "https://www.extraspace.com/",
+      "industry": "Real Estate",
+      "marketCap": "$33.5B",
+      "description": "Extra Space Storage Inc. is an American real estate investment trust headquartered in Cottonwood Heights, Utah that invests in self storage facilities. The company rents storage units, including climate controlled units, drive-up units, lockers, boat storage, RV storage and business storage under the brands Extra Space Storage, Life Storage, and Storage Express. As of April 29, 2025 the company owned and/or operated 3,714 locations in 43 states, and Washington, D.C. comprising approximately 2.6 million units 283.4 million square feet of net rentable space. It is the largest owner of self storage units in the United States and the largest self storage property manager.",
+      "descriptionHE": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Extra_Space_Storage",
+      "employees": 8393,
+      "price": 161.63,
+      "change": 0.6163
+    },
+    {
+      "ticker": "FDX",
+      "name": "FedEx",
+      "skipped": false,
+      "website": "https://www.fedex.com/en-us/home.html",
+      "industry": "Logistics & Transportation",
+      "marketCap": "$76.1B",
+      "description": "FedEx Corporation is an American multinational transportation, e-commerce, and business-services company headquartered in Memphis, Tennessee. Founded in 1971 by Frederick W. Smith as Federal Express Corporation, it began operations in 1973 as an express delivery company centered on an air-and-ground network based at Memphis International Airport. FedEx now provides parcel delivery, express transportation, freight forwarding, logistics, customs brokerage, supply-chain services, and retail printing and shipping services worldwide. In fiscal 2026, the company reported revenue of $94.7 billion and employed about 452,000 people.",
+      "descriptionHE": "פדקס, לשעבר פדרל אקספרס, היא חברת שילוח מטענים שמרכזה בארצות הברית, המציעה שירותי שליחים בארצות הברית וברחבי העולם. החברה מציעה גם שינוע מטענים כבדים, ביבשה ובאוויר, וכן שירות העתקת מסמכים ושירותים לוגיסטיים. \"פדקס\" הוא קיצור של שמה המקורי של החברה, \"פדרל אקספרס\".",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/FedEx",
+      "employees": 400000,
+      "price": 324.28,
+      "change": -0.1939
     }
   ]
 }
