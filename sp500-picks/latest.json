@@ -1,265 +1,309 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T19:39:06.719Z",
-  "windowStart": 400,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T19:35:20.132Z",
+  "windowStart": 440,
   "windowSize": 40,
-  "cyclePosition": 10,
+  "cyclePosition": 11,
   "totalWindows": 13,
   "requested": 15,
   "picked": 15,
-  "skippedCount": 10,
+  "skippedCount": 21,
   "skipped": [
     {
-      "ticker": "ROST",
+      "ticker": "TPL",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "SNDK",
+      "ticker": "TJX",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "SBAC",
+      "ticker": "TKO",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "SRE",
+      "ticker": "TTD",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "SHW",
+      "ticker": "TSCO",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "SJM",
+      "ticker": "TT",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "SNA",
+      "ticker": "TDG",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "SO",
+      "ticker": "TRV",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "SWK",
+      "ticker": "TYL",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     },
     {
-      "ticker": "STE",
+      "ticker": "UDR",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "ULTA",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "UAL",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "UHS",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "VLO",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "VEEV",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "VTR",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "VLTO",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "VRSK",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "VRTX",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "VTRS",
+      "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
+    },
+    {
+      "ticker": "VICI",
       "reason": "employee count unavailable: no employee count (P1128) on Wikidata"
     }
   ],
   "picks": [
     {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Group",
+      "ticker": "TXT",
+      "name": "Textron",
       "skipped": false,
-      "website": "https://www.royalcaribbeangroup.com/",
-      "industry": "Hotels, Restaurants & Leisure",
-      "marketCap": "$85.1B",
-      "description": "Royal Caribbean Group, formerly known as Royal Caribbean Cruises Ltd., is a cruise holding company headquartered in Miami, Florida, United States and incorporated in Liberia. It is the world's second-largest cruise line operator, after Carnival Corporation & plc. As of September 2025, Royal Caribbean Group fully owns three cruise lines: Royal Caribbean International, Celebrity Cruises, and Silversea Cruises. It also holds a 50% stake in TUI Cruises, which operates Mein Schiff and Hapag-Lloyd Cruises, with the Group's global fleet consisting of 71 ships.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Caribbean_Group",
-      "employees": 108,
-      "price": 308.56,
-      "change": -0.081
+      "website": "https://www.textron.com/",
+      "industry": "Aerospace & Defense",
+      "marketCap": "$13.7B",
+      "description": "Textron Inc. is an American industrial conglomerate based in Providence, Rhode Island. Textron's subsidiaries include Bell Textron, Kautex, Textron Aviation, and Lycoming Engines. It was founded by Royal Little in 1923 as the Special Yarns Company.",
+      "descriptionHE": "טקסטרון הוא קונגלומרט תעשייתי אמריקאי רב-לאומי, שמטהו שוכן בפרובידנס, רוד איילנד, ארצות הברית. החברה נוסדה בשנת 1923 על ידי רויאל ליטל כחברת טקסטיל בשם Special Yarns Company. במרוצת השנים גיוונה החברה את תחומי פעילותה והפכה לאחד הקונגלומרטים הראשונים בעולם במודל העסקי המודרני.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Textron",
+      "employees": 40000,
+      "price": 82.43,
+      "change": 0.0485
     },
     {
-      "ticker": "SPGI",
-      "name": "S&P Global",
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
       "skipped": false,
-      "website": "https://www.spglobal.com/",
-      "industry": "Financial Services",
-      "marketCap": "$134.9B",
-      "description": "S&P Global Inc. is an American publicly traded corporation headquartered in Manhattan, New York. Its primary areas of business are financial information, analytics, and energy and commodities intelligence. It is the parent company of S&P Global Ratings, S&P Global Energy, S&P Global Market Intelligence, and the Indian credit rating agency CRISIL. It is also the majority owner of the S&P Dow Jones Indices joint venture. \"S&P\" is a shortening of \"Standard and Poor's.\"",
+      "website": "https://corporate.thermofisher.com/us/en/index.html",
+      "industry": "Life Sciences Tools & Services",
+      "marketCap": "$266.0B",
+      "description": "Thermo Fisher Scientific Inc. is an American life science and clinical research company. It is a global supplier of analytical instruments, clinical development solutions, specialty diagnostics, laboratory, pharmaceutical and biotechnology services. Based in Waltham, Massachusetts, Thermo Fisher was formed through the merger of Thermo Electron and Fisher Scientific in 2006. Thermo Fisher Scientific has acquired other reagent, consumable, instrumentation, and service providers, including Life Technologies Corporation (2013), Alfa Aesar (2015), Affymetrix (2016), FEI Company (2016), BD Advanced Bioprocessing (2018), and PPD (2021).",
       "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/S%26P_Global",
-      "employees": 35000,
-      "price": 468.88,
-      "change": 0.4607
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thermo_Fisher_Scientific",
+      "employees": 125000,
+      "price": 728.23,
+      "change": 1.174
     },
     {
-      "ticker": "CRM",
-      "name": "Salesforce",
+      "ticker": "TRMB",
+      "name": "Trimble Inc.",
       "skipped": false,
-      "website": "https://www.salesforce.com/",
+      "website": "https://www.trimble.com/en",
       "industry": "Technology",
-      "marketCap": "$123.7B",
-      "description": "Salesforce, Inc. is an American software company headquartered in San Francisco, California; the company develops customer relationship management (CRM) software, which it sells as a subscription business model. The company is a component of the Dow Jones Industrial Average and the S&P 500.",
-      "descriptionHE": "Salesforce.com היא חברת תוכנה אמריקאית העוסקת בשירותי מחשוב ענן ומספקת שירותי תוכנה כשירות (SaaS) לניהול קשרי לקוחות (CRM) וכן פלטפורמת פיתוח (PaaS) לאפליקציות עסקיות (Force.com) עבור ארגונים, דרך רשת האינטרנט. מטה החברה שוכן בסן פרנסיסקו, בנוסף לעשרות משרדים ברחבי העולם. היא נסחרת בבורסה לניירות ערך בניו יורק תחת הסימול CRM. החל מאוגוסט 2020, סיילספורס היא מרכיב במדד דאו ג'ונס. סיילספורס דורגה במקום ה-120 במהדורת 2026 של רשימת Fortune 500, עם הכנסות של 37.895 מיליארד דולר.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salesforce",
-      "employees": 35000,
-      "price": 154.24,
-      "change": -0.2909
-    },
-    {
-      "ticker": "SLB",
-      "name": "Schlumberger",
-      "skipped": false,
-      "website": "https://www.slb.com/",
-      "industry": "Energy",
-      "marketCap": "$67.5B",
-      "description": "SLB, formerly known as Schlumberger, is a multinational oilfield services company.",
-      "descriptionHE": "SLB, לשעבר שלומברגר היא חברה לשירותי שדות נפט רב-לאומית אמריקאית. נכון לשנת 2022, היא חברת הקידוחים הימיים הגדולה בעולם וגם קבלנית הקידוחים הימיים הגדולה בעולם מבחינת הכנסות. SLB פועלת במעל ל-100 מדינות שונות ומעסיקה 111,000 עובדים המייצגים 160 לאומים. משרדי ההנהלה הראשיים נמצאים בארבע ערים מרכזיות: יוסטון, פריז, לונדון והאג.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/SLB",
-      "employees": 100000,
-      "price": 46.32,
-      "change": 0.1081
-    },
-    {
-      "ticker": "STX",
-      "name": "Seagate Technology",
-      "skipped": false,
-      "website": "https://investors.seagate.com/overview/default.aspx",
-      "industry": "Technology",
-      "marketCap": "$140.4B",
-      "description": "Seagate Technology Holdings plc is an multinational data storage company with its headquarters in the United States. It was incorporated in 1978 as Shugart Technology and commenced business in 1979. Since 2010, the company has been incorporated in Dublin, Ireland, with operational headquarters in Fremont, California, United States.",
-      "descriptionHE": "סיגייט טכנולוגיות היא חברה אמריקאית, ואחת מגדולות יצרניות הדיסקים הקשיחים ופתרונות האחסון בעולם. החברה הוקמה בשנת 1979 ומשרדיה המרכזיים ממוקמים בעיר קופרטינו שבמדינת קליפורניה בארצות הברית.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seagate_Technology",
-      "employees": 57900,
-      "price": 602.03,
-      "change": 2.2209
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow",
-      "skipped": false,
-      "website": "https://www.servicenow.com/",
-      "industry": "Technology",
-      "marketCap": "$81.6B",
-      "description": "ServiceNow, Inc. is an American software company that supplies cloud computing platforms for the creation and management of automated business workflows. The company was founded in Santa Clara, California, United States, in 2003 by Fred Luddy. It is listed on the New York Stock Exchange and is a constituent of the S&P 100 and S&P 500 indices.",
-      "descriptionHE": "ServiceNow היא חברה אמריקאית למחשוב ענן, שנוסדה בשנת 2003 על ידי פרד לאדי. מטה החברה שוכן בסנטה קלרה, קליפורניה, והיא פרושה על פני יותר מ-70 סניפים בכ-30 מדינות, כולל ישראל.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/ServiceNow",
-      "employees": 10371,
-      "price": 78.74,
-      "change": -0.2028
-    },
-    {
-      "ticker": "SPG",
-      "name": "Simon Property Group",
-      "skipped": false,
-      "website": "https://www.simon.com/",
-      "industry": "Real Estate",
-      "marketCap": "$70.8B",
-      "description": "Simon Property Group, Inc. is an American real estate investment trust that invests in shopping malls, outlet centers, and community/lifestyle centers. It is the largest owner of shopping malls in the United States and is headquartered in Indianapolis, Indiana. As of June 9, 2026, it owned interests in 235 properties.",
+      "marketCap": "$13.0B",
+      "description": "Trimble Inc. is an American software, hardware, and services technology company that was founded in 1978. Its headquarters is in Westminster, Colorado. It is publicly traded on the Nasdaq and listed on the S&P 500. Trimble develops hardware and software for a variety of business sectors including architecture, engineering, and construction (AEC); surveying, mapping, and geomatics (geospatial); and transportation and logistics (T&L).",
       "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Simon_Property_Group",
-      "employees": 3300,
-      "price": 222.32,
-      "change": 0.3294
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trimble_Inc.",
+      "employees": 11000,
+      "price": 58.31,
+      "change": 3.3499
     },
     {
-      "ticker": "SWKS",
-      "name": "Skyworks Solutions",
+      "ticker": "TFC",
+      "name": "Truist Financial",
       "skipped": false,
-      "website": "https://www.skyworksinc.com/",
-      "industry": "Semiconductors",
-      "marketCap": "$18.6B",
-      "description": "Skyworks Solutions, Inc. is an American semiconductor company headquartered in Irvine, California, United States. The company's shares are listed on the Nasdaq Global Select Market under the ticker symbol SWKS and is a constituent of the S&P 500.",
+      "website": "https://www.truist.com/",
+      "industry": "Banking",
+      "marketCap": "$50.6B",
+      "description": "Truist Financial Corporation is an American bank holding company headquartered in Charlotte, North Carolina. It was formed in December 2019 by the merger of BB&T and SunTrust. BB&T was the legal survivor of the merger, and the holding company traces its corporate lineage to Southern National Corporation of Lumberton, North Carolina, which merged with BB&T in 1995 and adopted the BB&T name in 1997. The banking side of the company traces its origins to a merchant bank founded in Wilson, North Carolina, in 1872.",
       "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Skyworks_Solutions",
-      "employees": 4400,
-      "price": 77.9,
-      "change": -1.1798
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Truist",
+      "employees": 30000,
+      "price": 42.86,
+      "change": 0.9896
     },
     {
-      "ticker": "SW",
-      "name": "Smurfit Westrock",
+      "ticker": "TSN",
+      "name": "Tyson Foods",
       "skipped": false,
-      "website": "https://www.smurfitwestrock.com/",
-      "industry": "Packaging",
-      "marketCap": "$19.9B",
-      "description": "Smurfit Westrock plc is an Irish company based in Dublin, Ireland, that manufactures corrugated and paper-based packaging. Its stock is listed on the New York Stock Exchange and the London Stock Exchange.",
+      "website": "https://www.tysonfoods.com/",
+      "industry": "Food Products",
+      "marketCap": "$21.1B",
+      "description": "Tyson Foods, Inc. is an American multinational corporation based in Springdale, Arkansas that operates in the food industry. The company is the world's second-largest processor and marketer of chicken, beef, and pork after JBS S.A. It is the largest meat company in America. It annually exports the largest percentage of beef out of the United States. Together with its subsidiaries, it operates major food brands, including Tyson, Jimmy Dean, Hillshire Farm, Ball Park, Wright Brand, Aidells, and State Fair.",
       "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smurfit_Westrock",
-      "employees": 42000,
-      "price": 38.1,
-      "change": -0.0787
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tyson_Foods",
+      "employees": 133000,
+      "price": 63.66,
+      "change": 0.8875
     },
     {
-      "ticker": "SOLV",
-      "name": "Solventum",
+      "ticker": "USB",
+      "name": "U.S. Bancorp",
       "skipped": false,
-      "website": "https://www.solventum.com/en-us/home/",
+      "website": "https://www.usbank.com/",
+      "industry": "Banking",
+      "marketCap": "$81.7B",
+      "description": "U.S. Bancorp is an American multinational banking institution headquartered in Minneapolis, Minnesota, and incorporated in Delaware. It is the 7th-largest bank in the United States as of March 2026. As the largest bank in the Midwestern United States, it is considered a domestic systemically important bank (D-SIB) by the Federal Reserve. It is the parent company of its primary operating entity, U.S. Bank National Association, which does business as U.S. Bank. The company provides banking, investment, mortgage, trust, and payment services to individuals, businesses, governmental entities, and other financial institutions.",
+      "descriptionHE": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/U.S._Bancorp",
+      "employees": 68108,
+      "price": 53.58,
+      "change": 1.1134
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber",
+      "skipped": false,
+      "website": "https://www.uber.com",
+      "industry": "Road & Rail",
+      "marketCap": "$122.2B",
+      "description": "Uber Technologies, Inc. is an American multinational transportation company that provides ride-hailing services, courier services, food delivery, and freight transport. It is headquartered in San Francisco, California, and operates in approximately 70 countries and 15,000 cities worldwide. It is the largest ridesharing company worldwide with over 202 million monthly active users and 10 million active drivers and couriers. It coordinates an average of 42 million trips and delivery orders per day, and has coordinated 72 billion trips and delivery orders since its inception in 2010. In the fourth quarter of 2025, the company had a take rate of 29.9% for mobility services and 19.2% for food delivery.",
+      "descriptionHE": "אוּבֶּר היא חברה אמריקאית המספקת שירות קריאת הסעה דרך האינטרנט ברחבי העולם. החברה, שמקום מושבה בסן פרנסיסקו, קליפורניה, מפתחת, משווקת ומפעילה את היישומון Uber המאפשר יצירת קשר בין נהגים לנוסעים, תיאום נסיעות ותשלום עליהן, ובתמורה גובה עמלה יחסית. חברת אובר פעילה במאות ערים בעשרות מדינות ברחבי העולם. על פי אובר, בערים בהן אובר פעילה היא הצליחה להוריד את מחירי הנסיעה ב-25–50 אחוזים.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uber",
+      "employees": 12000,
+      "price": 61.69,
+      "change": 0.7677
+    },
+    {
+      "ticker": "UNP",
+      "name": "Union Pacific Corporation",
+      "skipped": false,
+      "website": "https://www.up.com/index.htm",
+      "industry": "Road & Rail",
+      "marketCap": "$167.5B",
+      "description": "The Union Pacific Corporation is an American publicly traded railroad holding company serving as the holding company for the Union Pacific Railroad.",
+      "descriptionHE": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Union_Pacific_Corporation",
+      "employees": 46445,
+      "price": 290.14,
+      "change": 0.4292
+    },
+    {
+      "ticker": "UPS",
+      "name": "United Parcel Service",
+      "skipped": false,
+      "website": "https://www.ups.com/",
+      "industry": "Logistics & Transportation",
+      "marketCap": "$93.6B",
+      "description": "United Parcel Service, Inc. (UPS) is an American multinational shipping-and-receiving and supply chain management company founded in 1907. Originally known as the American Messenger Company specializing in telegraphs, UPS has expanded to become a Fortune 500 company and one of the world's largest shipping couriers. UPS is primarily known for its ground shipping services as well as the UPS Store, a retail chain which assists UPS shipments and provides tools for small businesses. UPS offers air shipping on an overnight or two-day basis and delivers to post office boxes through UPS Mail Innovations and UPS Ground Saver.",
+      "descriptionHE": "United Parcel Service היא חברה העוסקת במשלוחים בפריסה בין-לאומית. זו אחת מחברות השילוח הגדולות ביותר בעולם.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/United_Parcel_Service",
+      "employees": 434000,
+      "price": 115.16,
+      "change": 1.0353
+    },
+    {
+      "ticker": "URI",
+      "name": "United Rentals",
+      "skipped": false,
+      "website": "https://www.unitedrentals.com",
+      "industry": "Trading Companies & Distributors",
+      "marketCap": "$68.3B",
+      "description": "United Rentals, Inc. is an American equipment rental company, with about 16 percent of the North American market share as of 2022. It owns the largest rental fleet in the world with approximately 4,800 classes of equipment totaling about $20.59 billion in original equipment cost (OEC) as of 2025. The company has a combined total of 1,625 locations, including an integrated network of 1,504 rental locations in North America, 38 in Europe, 23 in Australia and 19 in New Zealand. In North America, the company operates in 49 U.S. states and Puerto Rico and in every Canadian province. In 2017, United Rentals' revenue totaled more than $6.64 billion, with over $1.35 billion in profit.",
+      "descriptionHE": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/United_Rentals",
+      "employees": 18800,
+      "price": 1139.35,
+      "change": 0.7009
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group",
+      "skipped": false,
+      "website": "https://www.unitedhealthgroup.com",
       "industry": "Health Care",
-      "marketCap": "$14.9B",
-      "description": "Solventum Corporation is an American health care company that was spun off from 3M on April 1, 2024.",
+      "marketCap": "$311.2B",
+      "description": "UnitedHealth Group Incorporated is an American multinational company based in Eden Prairie, Minnesota, specializing in health insurance and health care services. Selling insurance products under UnitedHealthcare, and health care services under the Optum brand, it is the world's fourth-largest company by revenue and the largest health care company by revenue. The company is ranked fourth on the 2026 Fortune Global 500.",
+      "descriptionHE": "קבוצת יונייטד הלת' היא חברה אמריקאית המספקת ביטוחי בריאות ושירותים רפואיים.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/UnitedHealth_Group",
+      "employees": 390000,
+      "price": 350.39,
+      "change": 1.1781
+    },
+    {
+      "ticker": "VRSN",
+      "name": "Verisign",
+      "skipped": false,
+      "website": "https://www.verisign.com",
+      "industry": "Technology",
+      "marketCap": "$29.7B",
+      "description": "Verisign, Inc. is an American company based in Reston, Virginia, that operates a diverse array of network infrastructure, including two of the Internet's thirteen root nameservers, the authoritative registry for the .com, .net, .web and .name generic top-level domains and the .cc country-code top-level domains, and the back-end systems for the .jobs and .edu sponsored top-level domains.",
       "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solventum",
-      "employees": 20000,
-      "price": 88.18,
-      "change": -0.1585
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verisign",
+      "employees": 1019,
+      "price": 342.41,
+      "change": 1.2898
     },
     {
-      "ticker": "LUV",
-      "name": "Southwest Airlines",
+      "ticker": "VZ",
+      "name": "Verizon",
       "skipped": false,
-      "website": "https://www.southwest.com/",
-      "industry": "Airlines",
-      "marketCap": "$20.7B",
-      "description": "Southwest Airlines is a low-cost airline in the United States. It is headquartered in the Love Field neighborhood of Dallas, Texas. It is the fourth-largest airline in North America when measured by passengers carried, as of 2024. With its all-Boeing 737 fleet, Southwest serves over 100 destinations in 42 states, Washington, D.C., Puerto Rico, and ten other countries and territories near the southern United States in the Gulf of Mexico and Caribbean Sea regions: Aruba, the Bahamas, Belize, the Cayman Islands, Costa Rica, Cuba, the Dominican Republic, Mexico, Jamaica, and Turks and Caicos Islands.",
-      "descriptionHE": "סאות'ווסט איירליינס היא חברת תעופה זולה (LCC) אמריקאית, שבסיסה הראשי נמצא בדאלאס, טקסס, ובסיסה הגדול ביותר נמצא בעיר שיקגו. החברה היא חברת התעופה הגדולה בעולם מבחינת מספר הנוסעים שהיא מטיסה, והרביעית בגודלה בעולם מבחינת היקף הצי שברשותה. בשנת 2009 הפעילה החברה כ-3,200 טיסות יומיות בממוצע. המודל העסקי של החברה מבוסס על שימוש במטוסי בואינג 737 בלבד, והפעלת טיסות לנמלי תעופה משניים, והיא אחת החברות הרווחיות בעולם.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Southwest_Airlines",
-      "employees": 59793,
-      "price": 42.88,
-      "change": 3.4499
+      "website": "https://www.verizon.com/",
+      "industry": "Telecommunication",
+      "marketCap": "$207.7B",
+      "description": "Verizon Communications Inc. is an American telecommunications company headquartered in New York City. It is the world's second-largest telecommunications company by revenue and its mobile network is the largest wireless carrier in the United States, with 146.8 million subscribers as of March 31, 2026. The company was founded as Bell Atlantic Corporation in 1983 out of the Breakup of the Bell System, and renamed to Verizon on June 30, 2000 as a result of a merger with GTE.",
+      "descriptionHE": "חברת ורייזון תקשורת היא חברת תקשורת אמריקאית רב-לאומית, המספקת שירותי תקשורת סלולרית, טלפוניה, מערכות מידע, ושירותי פס רחב ללקוחות בארצות הברית ובעולם.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verizon",
+      "employees": 132200,
+      "price": 51.31,
+      "change": 0.8848
     },
     {
-      "ticker": "SBUX",
-      "name": "Starbucks",
+      "ticker": "VRT",
+      "name": "Vertiv",
       "skipped": false,
-      "website": "https://www.starbucks.com/",
-      "industry": "Hotels, Restaurants & Leisure",
-      "marketCap": "$117.9B",
-      "description": "Starbucks Corporation is an American multinational chain of coffeehouses and roastery reserves headquartered in Seattle, Washington. It was founded in 1971 by Jerry Baldwin, Zev Siegl, and Gordon Bowker at Seattle's Pike Place Market initially as a coffee bean wholesaler. Starbucks was converted into a coffee shop serving espresso-based drinks under the ownership of Howard Schultz, who was chief executive officer from 1986 to 2000 and led the aggressive expansion of the franchise across the West Coast of the United States.",
-      "descriptionHE": "סטארבקס היא רשת בתי קפה אמריקאית רב-לאומית, והגדולה בעולם. מטה החברה נמצא בעיר סיאטל שבמדינת וושינגטון בארצות הברית. החברה קיבלה את שמה משמו של \"סטארבק\", דמות בספר מובי דיק, וסמלה הוא סירנה מצוירת. נכון לספטמבר 2026, מונה הרשת 41,607 סניפים בלמעלה מ-89 מדינות ברחבי העולם, מתוכם 18,176 סניפים בארצות הברית.לחברה סניפי \"דרייב ת'רו\" רבים שבהם הלקוחות מזמינים את המוצרים מתוך רכבם.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Starbucks",
-      "employees": 383000,
-      "price": 105.19,
-      "change": 0.4488
+      "website": "https://investors.vertiv.com/",
+      "industry": "Electrical Equipment",
+      "marketCap": "$73.9B",
+      "description": "Vertiv Holdings Co. is an American provider of infrastructure and services for data centers, communication networks, and commercial and industrial environments. Headquartered in Westerville, Ohio, Vertiv has around 34,000 employees worldwide, operating in more than 40 countries and with 30 manufacturing and assembly facilities.",
+      "descriptionHE": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vertiv",
+      "employees": 34000,
+      "price": 185.58,
+      "change": -0.7434
     },
     {
-      "ticker": "STT",
-      "name": "State Street Corporation",
+      "ticker": "V",
+      "name": "Visa Inc.",
       "skipped": false,
-      "website": "https://www.statestreet.com/",
+      "website": "https://usa.visa.com/",
       "industry": "Financial Services",
-      "marketCap": "$42.4B",
-      "description": "State Street Corporation is an American multinational financial services and bank holding company headquartered at One Congress Street in Boston. It is the second-oldest continuously operating U.S. bank, tracing its roots to Union Bank, chartered in 1792. As of the third quarter of 2026, State Street is one of the world's largest asset managers and custodians, with approximately US$6.3 trillion in assets under management and US$59.2 trillion under custody and administration.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/State_Street_Corporation",
-      "employees": 33783,
-      "price": 156.98,
-      "change": 0.4158
-    },
-    {
-      "ticker": "STLD",
-      "name": "Steel Dynamics",
-      "skipped": false,
-      "website": "https://www.steeldynamics.com/",
-      "industry": "Metals & Mining",
-      "marketCap": "$30.6B",
-      "description": "Steel Dynamics, Inc. (SDI) is an American steel producer based in Fort Wayne, Indiana. With a production capacity of 13 million tons of steel, the company is the third largest producer of carbon steel products in the United States. It is among the most profitable American steel companies in terms of profit margins and operating margin per ton. Based on its 2021 revenue, the company ranked 196th on the 2022 edition of the Fortune 500.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Steel_Dynamics",
-      "employees": 7780,
-      "price": 221.89,
-      "change": 1.3891
-    },
-    {
-      "ticker": "SYK",
-      "name": "Stryker Corporation",
-      "skipped": false,
-      "website": "https://www.stryker.com/",
-      "industry": "Health Care",
-      "marketCap": "$111.0B",
-      "description": "Stryker Corporation is an American multinational medical technologies corporation based in Portage, Michigan, United States. The company's products are used for medical surgery and neurotechnology, which include surgical equipment, patient and caregiver safety technologies, endoscopy systems, and patient handling, emergency medical equipment, and intensive care disposable products, as well as neurosurgical, neurovascular and oral and maxillofacial surgery implant products; and orthopedic surgery, which includes implants used in total joint replacements, such as hip, knee and shoulder, and trauma and extremities surgeries. Stryker's products are sold in over 75 countries and are used by 150 million patients annually. In 2024, 75% of the company's revenues came from the United States.",
-      "descriptionHE": null,
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stryker_Corporation",
-      "employees": 22000,
-      "price": 294.61,
-      "change": 0.8973
+      "marketCap": "$793.4B",
+      "description": "Visa Inc. is an American multinational payment card services corporation headquartered in San Francisco, California, United States. It facilitates electronic funds transfers worldwide, most commonly through Visa-branded credit cards, debit cards and prepaid cards.",
+      "descriptionHE": "ויזה בע\"מ היא תאגיד רב-לאומי אמריקאי המספק שירותי כרטיסי תשלום, שהמטה הראשי שלו שוכן בסן פרנסיסקו, קליפורניה. החברה מאפשרת העברות כספים אלקטרוניות ברחבי העולם, בעיקר באמצעות כרטיסי אשראי, כרטיסי חיוב וכרטיסים נטענים ממותג ויזה.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Visa_Inc.",
+      "employees": 31600,
+      "price": 447.45,
+      "change": 1.5178
     }
   ]
 }
